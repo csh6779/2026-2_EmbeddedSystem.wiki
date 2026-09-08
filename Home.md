@@ -1,3 +1,16 @@
 # 2026-2 임베디드 시스템
 
 [1주차](#)
+
+
+---
+
+## 1. 강의 소개 핵심 내용
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/2b33318a-256a-4c2b-9203-223cb82c6939" />
+
+---
+
+## 2. 2026년 개편된 내용
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/49c49ce1-00b2-4fa5-a4ec-effe54560dff" />
