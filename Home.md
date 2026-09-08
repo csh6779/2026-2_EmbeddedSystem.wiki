@@ -1,6 +1,6 @@
 # 2026-2 임베디드 시스템
 
-[1주차 Raspberry Pi와 첫 부팅](#https://github.com/Seonggyu0806/embedded_systems/wiki/1-week-Raspberry-Pi-4%EC%99%80-%EC%B2%AB-%EB%B6%80%ED%8C%85)
+[1주차 Raspberry Pi와 첫 부팅](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/1%EC%A3%BC%EC%B0%A8-Raspberry-Pi%EC%99%80-%EC%B2%AB-%EB%B6%80%ED%8C%85)
 
 
 ---
