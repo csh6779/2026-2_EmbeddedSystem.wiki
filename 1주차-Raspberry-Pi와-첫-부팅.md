@@ -156,7 +156,12 @@ python3 --version
 
 ### 실습 결과
 
-- 현재 Rasberry Pi가 없음으로 실습 불가.
+<img width="850" height="545" alt="image" src="https://github.com/user-attachments/assets/29776401-d963-44dd-8613-cf23a8e94d7d" />
+
+<img width="496" height="833" alt="image" src="https://github.com/user-attachments/assets/9cd2c60a-02fc-4966-b5f2-1cc004e55ebb" />
+
+<img width="727" height="451" alt="image" src="https://github.com/user-attachments/assets/531794e8-1d14-466f-be8d-d4b542d31737" />
+
 
 ## 7-2 첫 python 프로그램으로 실행 환경을 확인하기
 
@@ -174,7 +179,6 @@ print("Time:", datetime.now())
 # 실행
 python3 hello.py
 
-# 예상 결과
 # Hello, Raspberry Pi!
 # Host: raspberrypi
 # Python: 3.x.x
