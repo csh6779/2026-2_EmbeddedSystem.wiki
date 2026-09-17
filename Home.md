@@ -1,7 +1,8 @@
 # 2026-2 임베디드 시스템
 
 [1주차 Raspberry Pi와 첫 부팅](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/1%EC%A3%BC%EC%B0%A8-Raspberry-Pi%EC%99%80-%EC%B2%AB-%EB%B6%80%ED%8C%85)
-[2주차](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
+
+[2주차 원격 개발 환경](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 ---
 
