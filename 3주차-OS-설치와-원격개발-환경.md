@@ -68,23 +68,28 @@ sh@172.30.1.100
 
 # 6. Python 원격 실행 확인
 
-> 9. 실습 항목에 적어놓음
+> 9-3 Python 실행 - 실습 항목에 적어놓음
 
 https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD#9-%EC%8B%A4%EC%8A%B5
 
 # 7. Python 가상환경 설정
 
-> 9. 실습 항목에 적어놓음
+> 9-5 가상환경 - 실습 항목에 적어놓음
 
 https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD#9-%EC%8B%A4%EC%8A%B5
 
 
 # 8. Git과 GitHub업로드
 
-> 9. 실습 항목에 적어놓음
+> 9-6 Git 연동 - 실습 항목에 적어놓음
 
 https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD#9-%EC%8B%A4%EC%8A%B5
 
+# 10. 실습
+
+> 9. 실습 - 전체적인 내용을 해당 항목에 적어놓음
+
+https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD#9-%EC%8B%A4%EC%8A%B5
 
 
 
