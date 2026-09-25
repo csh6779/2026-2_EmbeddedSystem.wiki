@@ -9,9 +9,9 @@ Raspberry Pi 4에 Raspberry Pi OS를 설치하고, SSH와 VS Code Remote-SSH를 
 | 보드 | Raspberry Pi 4 |
 | 저장장치 | microSD 16GB |
 | OS | Raspberry Pi OS 64-bit |
-| 사용자 이름 | ryu-pi4 |
-| 호스트 이름 | ryu-pi4 |
-| 최종 유선 IP | 192.168.10.101 |
+| 사용자 이름 | sh |
+| 호스트 이름 | sh |
+| 최종 유선 IP | 172.30.1.100 |
 | 개발 도구 | VS Code Remote-SSH |
 | 주요 언어 | Python |
 
