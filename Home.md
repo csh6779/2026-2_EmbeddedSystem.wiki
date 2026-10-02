@@ -7,6 +7,7 @@
 [3주차 OS 설치와 원격개발 환경](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/3%EC%A3%BC%EC%B0%A8-OS-%EC%84%A4%EC%B9%98%EC%99%80-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 [4주차 GPIO 출력과 LED 제어](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/4%EC%A3%BC%EC%B0%A8-GPIO-%EC%B6%9C%EB%A0%A5%EA%B3%BC-LED-%EC%A0%9C%EC%96%B4)
+
 ---
 
 ## 1. 강의 소개 핵심 내용
