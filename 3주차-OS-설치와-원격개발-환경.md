@@ -1,6 +1,6 @@
-# 1. 실습 목표
+# 1. 학습 목표
 
-Raspberry Pi 4에 Raspberry Pi OS를 설치하고, SSH와 VS Code Remote-SSH를 이용해 원격 개발 환경을 구축한다. 이후 Python 파일을 원격에서 실행하고 GitHub에 업로드한다.
+- Raspberry Pi 4에 Raspberry Pi OS를 설치하고, SSH와 VS Code Remote-SSH를 이용해 원격 개발 환경을 구축한다. 이후 Python 파일을 원격에서 실행하고 GitHub에 업로드한다.
 
 # 2. 실습 환경
 
