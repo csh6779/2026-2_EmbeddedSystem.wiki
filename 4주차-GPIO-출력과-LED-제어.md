@@ -85,7 +85,10 @@ GPIO17
 
 <img width="535" height="216" alt="image" src="https://github.com/user-attachments/assets/2c9a1a11-6112-43ca-b430-cd382af1cd74" />
 
-> 실제 구성한 사진 찍어서 올리기
+> 실제 구성한 회로
+
+<img width="1400" height="1050" alt="image" src="https://github.com/user-attachments/assets/7c6a5e47-dfbd-42cc-a274-ddca5d1f44b7" />
+
 
 
 ---
@@ -141,6 +144,10 @@ led.close()
 
 > 실습 영상
 
+https://github.com/user-attachments/assets/450eeef2-f912-4b30-8c4c-16673b4ce519
+
+
+
 
 ## 6-3 안전한 종료 처리
 
@@ -183,6 +190,9 @@ finally:
 
 > 실습 영상
 
+https://github.com/user-attachments/assets/d593960d-9b93-4e80-a2da-bcd95abd7edc
+
+
 
 ### 점멸 시간 변경
 
@@ -224,6 +234,9 @@ finally:
 - pause()는 프로그램이 바로 종료되지 않도록 이벤트를 기다리는 역할을 한다.
 
 > 실습 영상
+
+https://github.com/user-attachments/assets/03e084cb-afdf-4479-9d2e-2aad252f0d0b
+
 
 ## 6-5 PWM을 이용한 LED 점등
 
