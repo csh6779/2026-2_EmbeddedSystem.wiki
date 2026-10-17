@@ -8,6 +8,8 @@
 
 [4주차 GPIO 출력과 LED 제어](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/4%EC%A3%BC%EC%B0%A8-GPIO-%EC%B6%9C%EB%A0%A5%EA%B3%BC-LED-%EC%A0%9C%EC%96%B4)
 
+[5주차 GPIO 입력과 스위치 이벤트](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/5%EC%A3%BC%EC%B0%A8-GPIO-%EC%9E%85%EB%A0%A5%EA%B3%BC-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
+
 ---
 
 ## 1. 강의 소개 핵심 내용
