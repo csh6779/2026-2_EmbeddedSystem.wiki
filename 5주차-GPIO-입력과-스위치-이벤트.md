@@ -7,23 +7,16 @@
 
 # 2. 실습 준비물
 
-<html>
-<body>
-<!--StartFragment-->
-구분 | 내용
--- | --
-보드 | Raspberry Pi 4 Model B
-언어 | Python 3
-라이브러리 | gpiozero
-버튼 입력 | GPIO17 (물리 핀 11)
-LED 출력 | GPIO18 (물리 핀 12)
-GND | 물리 핀 6
-부품 | 푸시버튼, LED, 330Ω 저항, 브레드보드, 점퍼선
-개발 환경 | SSH 원격 접속, Python 가상환경
-
-<!--EndFragment-->
-</body>
-</html>
+| 구분 | 내용 |
+|---|---|
+| 보드 | Raspberry Pi 4 Model B |
+| 언어 | Python 3 |
+| 라이브러리 | gpiozero |
+| 버튼 입력 | GPIO17 (물리 핀 11) |
+| LED 출력 | GPIO18 (물리 핀 12) |
+| GND | 물리 핀 6 |
+| 부품 | 푸시버튼, LED, 330Ω 저항, 브레드보드, 점퍼선 |
+| 개발 환경 | SSH 원격 접속, Python 가상환경 |
 
 ---
 
