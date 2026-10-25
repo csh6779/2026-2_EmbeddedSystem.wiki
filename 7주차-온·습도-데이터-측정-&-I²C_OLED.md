@@ -9,44 +9,36 @@
 
 # 2. 실습준비물
 
-<html>
-<body>
-<!--StartFragment-->
-구분 | 구성 요소
--- | --
-메인 보드 | Raspberry Pi 4
-온·습도 센서 | DHT22
-디스플레이 | SSD1306 OLED (128×64, I²C)
-회로 구성 | 브레드보드, 점퍼선
-개발 언어 | Python 3
-라이브러리 | Adafruit DHT, SSD1306, Blinka, Pillow
 
-<!--EndFragment-->
-</body>
-</html>
+| 구분 | 구성 요소 |
+|---|---|
+| 메인 보드 | Raspberry Pi 4 |
+| 온·습도 센서 | DHT22 |
+| 디스플레이 | SSD1306 OLED (128×64, I²C) |
+| 회로 구성 | 브레드보드, 점퍼선 |
+| 개발 언어 | Python 3 |
+| 라이브러리 | Adafruit DHT, SSD1306, Blinka, Pillow |
 
 ---
 
 
 # 3. 센서
-## 3-1 센서의 개념
-센서(Sensor)는 온도, 습도, 조도, 거리 등 물리적 환경의 변화를 감지하여 전기 신호 또는 디지털 데이터로 변환하는 장치이다.
-<html>
-<body>
-<!--StartFragment-->
-측정 대상 | 센서 예시 | 출력 데이터
--- | -- | --
-온도 | DHT22 | ℃
-습도 | DHT22 | %RH
-조도 | 조도 센서 | 아날로그 또는 디지털 값
-거리 | 초음파 센서 | cm
-압력 | 기압 센서 | hPa
 
-<!--EndFragment-->
-</body>
-</html>
+## 3-1 센서의 개념
+
+센서(Sensor)는 온도, 습도, 조도, 거리 등 물리적 환경의 변화를 감지하여 전기 신호 또는 디지털 데이터로 변환하는 장치이다.
+
+| 측정 대상 | 센서 예시 | 출력 데이터 |
+|---|---|---|
+| 온도 | DHT22 | ℃ |
+| 습도 | DHT22 | %RH |
+| 조도 | 조도 센서 | 아날로그 또는 디지털 값 |
+| 거리 | 초음파 센서 | cm |
+| 압력 | 기압 센서 | hPa |
+
 
 ## 3-2 아날로그와 디지털 신호
+
 <img width="980" height="466" alt="image" src="https://github.com/user-attachments/assets/b702cd0f-9d80-49d6-9257-4bd5b7b2c4a1" />
 
 ---
@@ -54,6 +46,7 @@
 # 4. I²C 통신
 
 ## 4-1 I²C란
+
  - I²C(Inter-Integrated Circuit)는 SDA와 SCL 두 신호선을 사용하여 여러 장치를 연결하는 직렬 통신 방식이다.
 
 ```
@@ -103,37 +96,27 @@
 <img width="1000" height="650" alt="KakaoTalk_20261025_165755627" src="https://github.com/user-attachments/assets/23e8bef0-cdde-415b-83a5-592587b0d6a5" />
 
 
-<html>
-<body>
-<!--StartFragment-->
-DHT22 핀 | Raspberry Pi
--- | --
-VCC | 센서 사양에 맞는 전원
-DATA | GPIO17 (물리 핀 11)
-GND | GND
 
-<!--EndFragment-->
-</body>
-</html>
+| DHT22 핀 | Raspberry Pi |
+|---|---|
+| VCC | 센서 사양에 맞는 전원 |
+| DATA | GPIO17 (물리 핀 11) |
+| GND | GND |
+
 
 
 ## 5-2  I²C_OLED 실습
 
 > MF 점퍼선이 부족함으로 추후 추가예정
 
-<html>
-<body>
-<!--StartFragment-->
-OLED 핀 | Raspberry Pi | 물리 핀
--- | -- | --
-VCC | 모듈 사양에 맞는 전원 | 모듈별 확인
-GND | GND | 6번 등
-SDA | GPIO2 | 3번
-SCL | GPIO3 | 5번
 
-<!--EndFragment-->
-</body>
-</html>
+| OLED 핀 | Raspberry Pi | 물리 핀 |
+|---|---|---|
+| VCC | 모듈 사양에 맞는 전원 | 모듈별 확인 |
+| GND | GND | 6번 등 |
+| SDA | GPIO2 | 3번 |
+| SCL | GPIO3 | 5번 |
+
 
 ---
 
