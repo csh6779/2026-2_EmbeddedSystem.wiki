@@ -244,7 +244,7 @@ print(f"실패 측정   : {failure}회")
 <img width="445" height="235" alt="3" src="https://github.com/user-attachments/assets/af021d9d-cdcc-4c6f-9ece-d043224015b0" />
 
 
-# 6-4 I²C통신 실습
+## 6-4 I²C통신 실습
 
 > 점퍼선 부족으로 인해 실습 불가 추후 추가예정
 
