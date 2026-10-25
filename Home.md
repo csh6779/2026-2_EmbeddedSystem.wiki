@@ -10,6 +10,8 @@
 
 [5주차 GPIO 입력과 스위치 이벤트](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/5%EC%A3%BC%EC%B0%A8-GPIO-%EC%9E%85%EB%A0%A5%EA%B3%BC-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 
+[6~7주차 온·습도 데이터 측정 & I²C_OLED](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/7%EC%A3%BC%EC%B0%A8-%EC%98%A8%C2%B7%EC%8A%B5%EB%8F%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B8%A1%EC%A0%95-&-I%C2%B2C_OLED)
+
 ---
 
 ## 1. 강의 소개 핵심 내용
