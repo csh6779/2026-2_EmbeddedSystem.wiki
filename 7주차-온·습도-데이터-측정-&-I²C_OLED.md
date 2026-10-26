@@ -279,7 +279,9 @@ print(f"실패 측정   : {failure}회")
 
 
 
-https://github.com/user-attachments/assets/11b1b674-5207-4119-b704-f6de8c28259a
+<video controls width="600">
+  <source src="https://github.com/user-attachments/assets/11b1b674-5207-4119-b704-f6de8c28259a" type="video/mp4">
+</video>
 
 
  
