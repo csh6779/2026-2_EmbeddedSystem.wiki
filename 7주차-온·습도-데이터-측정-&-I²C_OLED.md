@@ -124,7 +124,7 @@
 
 ## 6-1 DHT 실습 1
 
-- 회로도
+- 회로
 
 <img width="1000" height="650" alt="KakaoTalk_20261025_165755627" src="https://github.com/user-attachments/assets/bc217d3e-1772-4478-89da-9fd8f04ed67d" />
 
@@ -149,7 +149,7 @@ sensor.exit()  # 정상 실행 경로의 센서 자원 정리
 
 ## 6-2 DHT 실습 2
 
-- 회로도
+- 회로
 
 > 6-1과 상동
 
@@ -175,7 +175,7 @@ for count in range(1, 11):  # 1부터 10까지 총 10회
 
 ## 6-3 DHT 실습 3
 
-- 회로도 
+- 회로
 
 > 6-1과 상동
 
@@ -246,6 +246,41 @@ print(f"실패 측정   : {failure}회")
 
 ## 6-4 I²C통신 실습
 
-> 점퍼선 부족으로 인해 실습 불가 추후 추가예정
+- 회로
+
+<img width="900" height="550" alt="KakaoTalk_20261026_235627528_03" src="https://github.com/user-attachments/assets/9d89cfa1-0921-4518-9ec4-c0d25557cd08" />
+
+- 결과
+
+<img width="350" height="600" alt="KakaoTalk_20261026_235627528_02" src="https://github.com/user-attachments/assets/6035507f-c2c3-4d51-bbbe-9f0cf8bc9fbe" />
+
+
+## 6-5 I²C통신 실습2
+
+- 회로
+
+> 6-4와 상동
+
+- 결과
+
+<img width="900" height="550" alt="KakaoTalk_20261026_235627528_01" src="https://github.com/user-attachments/assets/80cd3320-abfa-4606-9dfd-4eb50e3ffa5b" />
+
+
+## 6-6 DHT + I²C통신 실습
+
+- 회로
+
+<img width="1000" height="650" alt="KakaoTalk_20261026_235644677" src="https://github.com/user-attachments/assets/2a7c2371-c734-408d-bccd-f7460e988b37" />
+
+- 결과
+
+<img width="900" height="550" alt="KakaoTalk_20261026_235627528" src="https://github.com/user-attachments/assets/61dc4702-ae64-41f8-9398-8d6d53c331cc" />
+
+
+
+
+https://github.com/user-attachments/assets/5b609543-049e-4b65-96fd-d44d1ca6daf6
+
+
 
  
