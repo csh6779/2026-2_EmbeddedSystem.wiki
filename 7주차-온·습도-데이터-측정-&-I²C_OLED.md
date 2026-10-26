@@ -277,11 +277,7 @@ print(f"실패 측정   : {failure}회")
 <img width="900" height="550" alt="KakaoTalk_20261026_235627528" src="https://github.com/user-attachments/assets/61dc4702-ae64-41f8-9398-8d6d53c331cc" />
 
 
-
-
-<video controls width="600">
-  <source src="https://github.com/user-attachments/assets/11b1b674-5207-4119-b704-f6de8c28259a" type="video/mp4">
-</video>
-
-
  
+
+https://github.com/user-attachments/assets/7237eda0-3584-4659-9258-f0cdcd08325b
+
