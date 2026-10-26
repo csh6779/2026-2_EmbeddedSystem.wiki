@@ -279,8 +279,7 @@ print(f"실패 측정   : {failure}회")
 
 
 
-https://github.com/user-attachments/assets/5b609543-049e-4b65-96fd-d44d1ca6daf6
-
+https://github.com/user-attachments/assets/11b1b674-5207-4119-b704-f6de8c28259a
 
 
  
