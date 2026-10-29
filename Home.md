@@ -12,6 +12,8 @@
 
 [6~7주차 온·습도 데이터 측정 & I²C_OLED](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/7%EC%A3%BC%EC%B0%A8-%EC%98%A8%C2%B7%EC%8A%B5%EB%8F%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B8%A1%EC%A0%95-&-I%C2%B2C_OLED)
 
+[8주차 팀프로젝트 제안서](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/8%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
+
 ---
 
 ## 1. 강의 소개 핵심 내용
