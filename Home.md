@@ -14,6 +14,10 @@
 
 [8주차 팀프로젝트 제안서](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/8%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
 
+[9주차 센서 데이터 저장](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/9%EC%A3%BC%EC%B0%A8-%EC%84%BC%EC%84%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5)
+
+[9주차(2) 프로젝트 기획서](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/9%EC%A3%BC%EC%B0%A8(2)-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+
 ---
 
 ## 1. 강의 소개 핵심 내용
