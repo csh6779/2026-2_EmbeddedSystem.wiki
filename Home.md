@@ -19,6 +19,8 @@
 [9주차(2) 프로젝트 기획서](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/9%EC%A3%BC%EC%B0%A8(2)-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 [10주차 네트워크와 웹 제어](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/10%EC%A3%BC%EC%B0%A8-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-%EC%9B%B9-%EC%A0%9C%EC%96%B4)
+
+
 ---
 
 ## 1. 강의 소개 핵심 내용
