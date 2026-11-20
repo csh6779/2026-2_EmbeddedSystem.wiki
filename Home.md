@@ -20,6 +20,7 @@
 
 [10주차 네트워크와 웹 제어](https://github.com/csh6779/2026-2_EmbeddedSystem/wiki/10%EC%A3%BC%EC%B0%A8-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-%EC%9B%B9-%EC%A0%9C%EC%96%B4)
 
+[11주차 HTTPs 개념 이해 실습]()
 
 ---
 
